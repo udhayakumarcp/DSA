@@ -102,6 +102,8 @@ console.log(numbers[2]); // Constant time, regardless of array size
 
 _Time grows with input size n. Curves that stay flat (O(1), O(log n)) scale well; curves that shoot up (O(2ⁿ), O(n!)) quickly become impractical._
 
+_Image credit: "Big O Notation for Tech Babies: Ice Cream Analogy" by Rare_Breed, via [Medium](https://medium.com/@Rare_Breed/big-o-notation-for-tech-babies-ice-cream-analogy-f16a762a9ee5)._
+
 ### Example: O(n)
 
 ```javascript
