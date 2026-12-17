@@ -39,7 +39,7 @@ Both need data storage, but they have different requirements.
 
 | Requirement                             | Suitable Data Structure                      |
 | --------------------------------------- | -------------------------------------------- |
-| Store a list of employees               | **[Array](01-linear/01-array.md)**           |
+| Store a list of employees               | **[Array](01-linear/01-array/README.md)**           |
 | Quickly find records by key             | **[Hash Map](03-associative/hash%20map.md)** |
 | Store unique items and check membership | **[Hash Set](03-associative/hash%20set.md)** |
 | Maintain browser history                | **[Stack](01-linear/03-stack.md)**           |
@@ -55,7 +55,7 @@ There are **three major categories**:
 
 | Category           | How elements are arranged                         | Structures                                                                                                                                 |
 | ------------------ | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| 🔗 **Linear**      | Sequentially, one after another                   | [Array](01-linear/01-array.md), [Linked List](01-linear/02-linked-list.md), [Stack](01-linear/03-stack.md), [Queue](01-linear/04-queue.md) |
+| 🔗 **Linear**      | Sequentially, one after another                   | [Array](01-linear/01-array/README.md), [Linked List](01-linear/02-linked-list.md), [Stack](01-linear/03-stack.md), [Queue](01-linear/04-queue.md) |
 | 🌳 **Non-linear**  | Hierarchically or in a network                    | [Tree](02-non-linear/01-tree.md), [Graph](02-non-linear/02-graph.md)                                                                       |
 | 🗝️ **Associative** | Directly by a **key** (or value), not by position | [Hash Map](03-associative/hash%20map.md), [Hash Set](03-associative/hash%20set.md)                                                         |
 
@@ -126,7 +126,7 @@ The work grows proportionally with input size, so the complexity is **O(n)**.
 
 If you're new to data structures, read the pages in this order:
 
-1. 🧱 [Array](01-linear/01-array.md): the simplest structure, and the basis for many others.
+1. 🧱 [Array](01-linear/01-array/README.md): the simplest structure, and the basis for many others.
 2. 🔗 [Linked List](01-linear/02-linked-list.md): how data can be connected without a fixed index.
 3. 📥 [Stack](01-linear/03-stack.md) and [Queue](01-linear/04-queue.md): restricted ways of adding and removing items.
 4. ⚡ [Hash Map](03-associative/hash%20map.md) and [Hash Set](03-associative/hash%20set.md): fast lookup by key or value.
